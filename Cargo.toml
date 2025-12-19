@@ -1,0 +1,11 @@
+[package]
+name = "pokidaya"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+tokio={version = "1.48.0",features = ["full"]}
+serde={version = "1.0.228",features = ["derive"]}
+serde_json={version = "1.0.145",features = []}
+reqwest={version = "0.12.26",features = []}
+futures={version = "0.3.31",features = []}
